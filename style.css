@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #f6d365, #fda085);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.input-area button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff7b54;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-area button:hover {
+  background: #ff5722;
+}
+
+.category {
+  border: 2px solid #ffd2b5;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #fffdf9;
+}
+
+.category h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #333;
+}
+
+.category-total {
+  color: #ff7043;
+  font-weight: bold;
+}
+
+.expense-item {
+  background: #ffe9dc;
+  border: 1px solid #ffc8aa;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.expense-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.expense-form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.expense-form button {
+  padding: 8px 15px;
+  background: #ff8a65;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.expense-form button:hover {
+  background: #ff5722;
+}
+
+.total-summary {
+  background: #ffedd5;
+  text-align: center;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+}

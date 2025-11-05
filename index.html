@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Manager v2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Expense Manager </h1>
+
+    <!-- Thêm mục chi tiêu -->
+    <div class="card input-area">
+      <input id="categoryName" type="text" placeholder="Enter category (e.g. Food, Travel)" />
+      <button id="btnAddCategory">Add Category</button>
+    </div>
+
+    <!-- Khu vực danh sách các mục -->
+    <div id="categories"></div>
+
+    <!-- Tổng toàn bộ -->
+    <div class="summary total-summary">
+      <h2>Grand Total: <span id="grandTotal">0</span> $</h2>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Expense Manager v2 — Categorized Tracking</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
